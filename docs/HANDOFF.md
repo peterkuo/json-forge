@@ -71,3 +71,11 @@ node tools/preview.mjs
 
 - 下一步：由「**GH 發布員**」單線排隊執行 `gh repo create peterkuo/json-forge --public`、推送 `main`、啟用 GitHub Pages（`main` `/`）、驗收正式站並投遞 `directory-queue` 收錄公開目錄。
 - 大檔案（> 15 MB）可開啟但已顯示效能提示，樹狀檢視採單次 1,500 節點上限與 100 筆分批載入保護手機記憶體；若未來有超大檔需求，可評估 Web Worker 背景解析。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T12:29:31.844Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/json-forge（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/json-forge/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs json-forge --sync --queue` 投遞至 `webApps` 待合批收錄。
